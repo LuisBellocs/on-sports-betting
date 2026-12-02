@@ -1,0 +1,15 @@
+partido,fecha,mercado,seleccion,cuota,p_ganar,ve,ve_bajo,ve_alto,ve_si_mercado,ve_usado,fraccion_bankroll,monto,estado
+Sociedad vs Real Madrid,2026-12-02,Over/Under 2.5,Over 2.5,1.3,0.736,-0.0432,-0.0796,-0.0313,-0.0611,-0.0557,0.0,0.0,VE menor a 3%
+Sociedad vs Real Madrid,2026-12-02,Over/Under 2.5,Under 2.5,3.38,0.264,-0.1076,-0.1387,-0.013,-0.0611,-0.0751,0.0,0.0,VE menor a 3%
+Sociedad vs Real Madrid,2026-12-02,1X2,Local,5.81,0.1955,0.136,-0.0678,0.0803,-0.0602,-0.0014,0.0,0.0,VE menor a 3%
+Sociedad vs Real Madrid,2026-12-02,1X2,Empate,5.19,0.1808,-0.0615,-0.1028,-0.0247,-0.0602,-0.0606,0.0,0.0,VE menor a 3%
+Sociedad vs Real Madrid,2026-12-02,1X2,Visitante,1.43,0.6237,-0.1082,-0.1016,-0.0491,-0.0602,-0.0746,0.0,0.0,VE menor a 3%
+Sociedad vs Real Madrid,2026-12-02,Hándicap asiático,Sociedad +1.25,1.89,0.5817,0.008,-0.086,-0.0023,-0.0651,-0.0432,0.0,0.0,VE menor a 3%
+Sociedad vs Real Madrid,2026-12-02,Hándicap asiático,Real Madrid -1.25,1.85,0.4183,-0.1235,-0.1224,-0.0411,-0.0651,-0.0826,0.0,0.0,VE menor a 3%
+Barcelona vs Ath Madrid,2026-12-02,Over/Under 2.5,Over 2.5,1.26,0.7793,-0.0181,-0.0827,-0.0227,-0.0633,-0.0498,0.0,0.0,"cuota fuera de [1.3, 6.0]"
+Barcelona vs Ath Madrid,2026-12-02,Over/Under 2.5,Under 2.5,3.65,0.2207,-0.1944,-0.1811,-0.0071,-0.0633,-0.1027,0.0,0.0,VE menor a 3%
+Barcelona vs Ath Madrid,2026-12-02,1X2,Local,1.38,0.6022,-0.169,-0.1217,-0.0648,-0.0646,-0.0959,0.0,0.0,VE menor a 3%
+Barcelona vs Ath Madrid,2026-12-02,1X2,Empate,5.43,0.176,-0.0444,-0.0994,-0.0335,-0.0646,-0.0585,0.0,0.0,VE menor a 3%
+Barcelona vs Ath Madrid,2026-12-02,1X2,Visitante,6.24,0.2218,0.3842,-0.0415,0.1703,-0.0646,0.0701,0.0,0.0,"cuota fuera de [1.3, 6.0]"
+Barcelona vs Ath Madrid,2026-12-02,Hándicap asiático,Barcelona -1.5,1.91,0.4068,-0.2231,-0.1503,-0.0674,-0.068,-0.1146,0.0,0.0,VE menor a 3%
+Barcelona vs Ath Madrid,2026-12-02,Hándicap asiático,Ath Madrid +1.5,1.82,0.5932,0.0797,-0.0687,0.0103,-0.068,-0.0237,0.0,0.0,VE menor a 3%
