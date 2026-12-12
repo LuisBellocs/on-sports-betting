@@ -8,15 +8,15 @@ Reglas: bankroll inicial 1,000, Kelly 0.25, VE mínimo 3%, peso del modelo 0.3, 
 
 | Medida | Valor |
 |---|---|
-| Apuestas | 78 |
-| Aciertos | 32.1% |
-| Total apostado | 493.64 |
-| **Ganancia** | **+25.65** (capital final 1,025.65) |
-| Rendimiento sobre lo apostado (yield) | +5.2% |
-| Caída máxima desde un pico (drawdown) | 7.2% |
-| Probabilidad de terminar en ganancia (remuestreo de jornadas) | 61.0% |
-| CLV medio (cuota tomada contra cuota de cierre) | +0.6% |
-| Apuestas con mejor cuota que el cierre | 44.9% |
+| Apuestas | 77 |
+| Aciertos | 32.5% |
+| Total apostado | 496.87 |
+| **Ganancia** | **+12.87** (capital final 1,012.87) |
+| Rendimiento sobre lo apostado (yield) | +2.6% |
+| Caída máxima desde un pico (drawdown) | 7.9% |
+| Probabilidad de terminar en ganancia (remuestreo de jornadas) | 55.7% |
+| CLV medio (cuota tomada contra cuota de cierre) | +0.3% |
+| Apuestas con mejor cuota que el cierre | 45.5% |
 
 El **CLV** es la mejor señal de habilidad a largo plazo: si las cuotas que tomas suelen ser mejores que las de cierre, el mercado terminó moviéndose hacia tu predicción.
 
@@ -26,11 +26,11 @@ El **CLV** es la mejor señal de habilidad a largo plazo: si las cuotas que toma
 
 | VE mínimo | Apuestas | Aciertos | Rendimiento por apuesta | Ganancia (unidades) | p-valor (rendimiento > 0) |
 |---|---|---|---|---|---|
-| 0% | 756 | 38.2% | -9.9% | -75.1 | 0.988 |
-| 2% | 621 | 37.0% | -11.5% | -71.4 | 0.990 |
-| 5% | 472 | 35.0% | -13.3% | -62.9 | 0.989 |
-| 10% | 302 | 34.1% | -10.4% | -31.5 | 0.913 |
-| 15% | 197 | 34.5% | -4.7% | -9.3 | 0.680 |
+| 0% | 758 | 38.7% | -8.9% | -67.1 | 0.978 |
+| 2% | 623 | 37.4% | -9.3% | -58.0 | 0.968 |
+| 5% | 452 | 35.2% | -12.0% | -54.1 | 0.978 |
+| 10% | 287 | 35.5% | -6.4% | -18.4 | 0.789 |
+| 15% | 192 | 33.9% | -4.8% | -9.3 | 0.680 |
 
 Un p-valor menor a 0.05 indicaría que la ganancia probablemente no es suerte. Si ningún umbral lo logra, la estrategia todavía no ha demostrado ventaja sobre el mercado.
 
@@ -40,10 +40,10 @@ VE usado = peso × VE del modelo + (1 − peso) × VE según el mercado. Un peso
 
 | Peso del modelo | Apuestas | Aciertos | Rendimiento por apuesta | Ganancia (unidades) | p-valor |
 |---|---|---|---|---|---|
-| 1 | 566 | 36.4% | -11.9% | -67.6 | 0.989 |
-| 0.5 | 242 | 34.7% | -8.6% | -20.9 | 0.840 |
-| 0.3 (actual) | 82 | 30.5% | +3.0% | +2.4 | 0.435 |
-| 0.2 | 25 | 28.0% | -2.0% | -0.5 | 0.524 |
+| 1 | 554 | 36.1% | -11.3% | -62.6 | 0.983 |
+| 0.5 | 237 | 35.4% | -6.2% | -14.8 | 0.759 |
+| 0.3 (actual) | 80 | 31.2% | +4.2% | +3.3 | 0.411 |
+| 0.2 | 26 | 26.9% | -5.8% | -1.5 | 0.571 |
 | 0.1 | 0 | | | | |
 
 Cuidado: elegir el peso mirando esta tabla es ajustar al pasado; trátala como orientación, no como prueba de ventaja.
@@ -52,8 +52,8 @@ Cuidado: elegir el peso mirando esta tabla es ajustar al pasado; trátala como o
 
 | Mercado | Apuestas | Apostado | Ganancia |
 |---|---|---|---|
-| 1X2 | 50 | 267.87 | +63.55 |
-| Hándicap asiático | 13 | 144.92 | -59.01 |
-| Over/Under 2.5 | 15 | 80.85 | +21.11 |
+| 1X2 | 50 | 266.74 | +50.64 |
+| Hándicap asiático | 12 | 146.17 | -53.95 |
+| Over/Under 2.5 | 15 | 83.97 | +16.18 |
 
 Limitación: los pesos del ensamble se eligieron con este mismo periodo de prueba; como son casi iguales entre modelos, el efecto es pequeño, pero el resultado real puede ser algo peor.
