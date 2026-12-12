@@ -31,3 +31,13 @@ fecha,local,visitante,carpeta,modelo,p_over25,prediccion,goles_reales,acierto
 2026-12-06,Getafe,Valencia,2026-12-04_proximos,modelo-20261204-1049,0.3518,under,3,0
 2026-12-06,Osasuna,Elche,2026-12-04_proximos,modelo-20261204-1049,0.4642,under,2,1
 2026-12-07,Sevilla,Malaga,2026-12-04_proximos,modelo-20261204-1049,0.5304,over,7,1
+2026-12-11,Elche,Sevilla,2026-12-11_proximos,modelo-20261211-1920,0.5511,over,,
+2026-12-12,Betis,Santander,2026-12-11_proximos,modelo-20261211-1920,0.7966,over,,
+2026-12-12,Levante,Alaves,2026-12-11_proximos,modelo-20261211-1920,0.5437,over,,
+2026-12-12,Malaga,Barcelona,2026-12-11_proximos,modelo-20261211-1920,0.824,over,,
+2026-12-12,Villarreal,Vallecano,2026-12-11_proximos,modelo-20261211-1920,0.6456,over,,
+2026-12-13,Ath Madrid,Valencia,2026-12-11_proximos,modelo-20261211-1920,0.5697,over,,
+2026-12-13,La Coruna,Ath Bilbao,2026-12-11_proximos,modelo-20261211-1920,0.5841,over,,
+2026-12-13,Real Madrid,Osasuna,2026-12-11_proximos,modelo-20261211-1920,0.7076,over,,
+2026-12-13,Sociedad,Getafe,2026-12-11_proximos,modelo-20261211-1920,0.4599,under,,
+2026-12-14,Espanol,Celta,2026-12-11_proximos,modelo-20261211-1920,0.453,under,,
